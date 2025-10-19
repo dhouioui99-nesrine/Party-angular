@@ -1,0 +1,65 @@
+.register-container, .verify-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 2rem;
+  background: #0C0E23;
+  color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+h2 {
+  text-align: center;
+  color: #F28C1D;
+  margin-bottom: 1rem;
+}
+
+.form-group, .input-section {
+  margin-bottom: 1.2rem;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.qr-section {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.qr-image {
+  width: 220px;
+  height: 220px;
+  margin-top: 10px;
+}
+
+.btn {
+  width: 100%;
+  background-color: #F28C1D;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #e27c10;
+}
+
+.error {
+  color: #ff5c5c;
+  font-size: 0.9rem;
+  text-align: center;
+}

@@ -1,0 +1,24 @@
+<div class="verify-container">
+  <h2>Vérification MFA</h2>
+
+  <div *ngIf="qrCode" class="qr-section">
+    <p>📱 Scannez ce code QR avec votre application d’authentification (ex: Google Authenticator, Authy...)</p>
+    <img [src]="qrCode" alt="QR Code" class="qr-image" />
+  </div>
+
+  <div class="input-section">
+    <label for="mfaCode">Entrez le code à 6 chiffres</label>
+    <input
+      id="mfaCode"
+      type="text"
+      [(ngModel)]="mfaCode"
+      maxlength="6"
+      placeholder="123456"
+      required
+    />
+  </div>
+
+  <button (click)="verifyMfaCode()" class="btn">Vérifier le code</button>
+
+  <p *ngIf="errorMessage" class="error">{{ errorMessage }}</p>
+</div>
